@@ -1,0 +1,6 @@
+name,email,signup_date,age,city
+Ada Dummy,ada.dummy@example.com,2025-01-12,29,Bekasi
+Budi Contoh,budi.contoh@example.com,2025-02-03,34,Jakarta
+Citra Fiktif,citra.fiktif@example.com,2025-03-21,27,Bandung
+Dodi Palsu,not-an-email,2025-13-40,150,Surabaya
+Eka Contoh,,2025-05-04,22,
