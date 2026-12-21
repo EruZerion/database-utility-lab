@@ -12,6 +12,12 @@ offline against files you point it at.
 
 ---
 
+## 📸 Preview
+
+![preview](docs/preview-database-utility-lab.png)
+
+Keluaran nyata dari `python -m dbutil.conn_check demo.db` dan `python -m dbutil.validate examples/data.csv --rule email=required --rule email=email --rule signup_date=date --rule age=range:0:120`.
+
 ## Why
 
 Most "database helpers" are either a 2 000-line ORM or a shell one-liner that
