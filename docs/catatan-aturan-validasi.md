@@ -69,6 +69,27 @@ Dengan `--json`, laporan yang sama keluar sebagai JSON:
       "rule": "email",
       "value": "not-an-email",
       "message": "value is not a valid email address"
+    },
+    {
+      "row": 5,
+      "column": "signup_date",
+      "rule": "date",
+      "value": "2025-13-40",
+      "message": "value is not a real calendar date"
+    },
+    {
+      "row": 5,
+      "column": "age",
+      "rule": "range",
+      "value": "150",
+      "message": "value 150 is outside [0, 120]"
+    },
+    {
+      "row": 6,
+      "column": "email",
+      "rule": "required",
+      "value": "",
+      "message": "value is required"
     }
   ]
 }
