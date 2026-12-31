@@ -76,10 +76,12 @@ Perilaku yang perlu diketahui:
 
 - Destination yang sudah ada **ditolak** (tidak ditimpa), kecuali `--force`.
 - Bila destination berupa direktori (atau argumen berakhir `/`), nama file dibuat
-  otomatis: `<nama>-YYYYmmdd-HHMMSS.backup<ext>`.
+  otomatis: `<nama>-YYYYmmdd-HHMMSS.backup<ext>`. Untuk `--verify-only`, berikan
+  path file backup secara eksplisit - direktori akan menghasilkan nama baru
+  bertimestamp saat ini, bukan menemukan backup lama.
 - Verifikasi berhasil hanya jika `integrity_check` di salinan bernilai `ok`
   **dan** jumlah tabel sumber = jumlah tabel salinan.
-- Exit code: `0` sukses, `1` gagal verifikasi, `2` error argumen (argparse).
+- Exit code: `0` sukses, `1` checklist/verifikasi gagal, `2` error argumen (argparse).
 
 ## 4. Dari Kode Python
 
